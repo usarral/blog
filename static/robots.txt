@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://blog.usarr.tech
+Host: https://blog-usarral.vercel.app
 
 # Sitemaps
-Sitemap: https://blog.usarr.tech/sitemap.xml
+Sitemap: https://blog-usarral.vercel.app/sitemap.xml

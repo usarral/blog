@@ -17,6 +17,204 @@
     {
       "source": "/youtube/",
       "destination": "https://www.youtube.com/channel/UCHarnqEHtcQ616mopL_pjmg/?sub_confirmation=1"
+    },
+    {
+      "source": "/instalacion-hugo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/hugo-cms-installation-es/",
+      "permanent": true
+    },
+    {
+      "source": "/docker/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/docker-installation-es/",
+      "permanent": true
+    },
+    {
+      "source": "/generador_carteles/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/poster-generator-gdm-la-merced-es/",
+      "permanent": true
+    },
+    {
+      "source": "/stable_diffusion/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/stable-diffusion-google-colab-es/",
+      "permanent": true
+    },
+    {
+      "source": "/despliegue_lampp/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/deploy-lampp-stack-docker-es/",
+      "permanent": true
+    },
+    {
+      "source": "/figma_to_html/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/figma-to-html-es/",
+      "permanent": true
+    },
+    {
+      "source": "/aragon-skills-2023/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/aragon-skills-2023-es/",
+      "permanent": true
+    },
+    {
+      "source": "/como-las-fake-news-y-textos-generados-pueden-afectar-inteligencias-artificiales/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/fake-news-ai-generated-texts-affect-ai-es/",
+      "permanent": true
+    },
+    {
+      "source": "/en/figma_to_html/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/en/posts/figma-to-html/",
+      "permanent": true
+    },
+    {
+      "source": "/en/como-las-fake-news-y-textos-generados-pueden-afectar-inteligencias-artificiales/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/en/posts/fake-news-ai-generated-texts-affect-ai/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/en/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/en/posts/",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/en/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/index.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/es/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/en/index.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://usarral.com/en/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "old.usarral.com"
+        }
+      ],
+      "destination": "https://blog-usarral.vercel.app/$1",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
