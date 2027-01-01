@@ -1,5 +1,9 @@
 # Blog | Usarral
 
+> **Archivado.** El blog actual es [usarral.com](https://usarral.com). Este sitio se conserva en
+> <https://blog-usarral.vercel.app> con `noindex`, y `old.usarral.com` redirige a los artículos
+> equivalentes del blog nuevo (ver `vercel.json`).
+
 Blog realizado en la asignatura Desarrollo Web en Entorno Servidor.
 **Índice** :scroll:  
 
